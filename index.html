@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortex - Survive the Pull!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e0533 0%, #0a0015 100%);
+            font-family: 'Arial', sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        
+        #header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin: 10px 0;
+            text-shadow: 0 0 20px #9650c8, 0 0 40px #9650c8;
+            background: linear-gradient(45deg, #00ffff, #9650c8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        #game-container {
+            position: relative;
+            box-shadow: 0 0 50px rgba(150, 80, 200, 0.5);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        #instructions {
+            margin-top: 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+        }
+        
+        .control {
+            display: inline-block;
+            margin: 10px 20px;
+            padding: 10px 20px;
+            background: rgba(0, 255, 255, 0.2);
+            border-radius: 5px;
+            border: 2px solid #00ffff;
+        }
+        
+        .key {
+            font-weight: bold;
+            color: #00ffff;
+            font-size: 1.2em;
+        }
+        
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 1.5em;
+            color: #00ffff;
+        }
+    </style>
+</head>
+<body>
+    <div id="header">
+        <h1>🌀 VORTEX 🌀</h1>
+        <p style="font-size: 1.2em; opacity: 0.8;">Survive the Gravitational Pull</p>
+    </div>
+    
+    <div id="game-container">
+        <canvas id="canvas"></canvas>
+        <div id="loading">Loading game...</div>
+    </div>
+    
+    <div id="instructions">
+        <h2>How to Play</h2>
+        <div class="control">
+            <span class="key">SPACE</span> - Hold to push outward
+        </div>
+        <div class="control">
+            <span class="key">R</span> - Restart
+        </div>
+        <div class="control">
+            <span class="="key">ESC</span> - Quit
+        </div>
+        <p style="margin-top: 20px;">
+            🎯 Avoid the purple vortex in the center<br>
+            🚫 Dodge the red debris coming from all sides<br>
+            ⏱️ Survive as long as possible!
+        </p>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/gh/pygame-web/pygbag@0.8.7/static/pythons.js" type="module" async defer></script>
+</body>
+</html>
