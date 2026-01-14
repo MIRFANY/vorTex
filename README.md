@@ -1,7 +1,10 @@
 # Vortex - 2D Survival Game
 
 A hypnotic survival game where you orbit a deadly vortex while dodging debris!
+
+Walkthrough: https://youtu.be/XF_BnPiJ2VY
 Live : https://vor-tex.vercel.app/
+
 
 ## 🎮 Game Description
 
